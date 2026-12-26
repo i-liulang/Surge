@@ -5,4 +5,12 @@ payload:
 - DOMAIN,hkt01.easyemby.com
 - DOMAIN,hgc01.easyemby.com
 - DOMAIN,jp01.easyemby.com
-- DOMAIN-SUFFIX,video.easyemby.com
+- DOMAIN,video.easyemby.com
+
+# > 流媒体予初Pro服务器
+- DOMAIN,yuchu.tv
+
+# > 流媒体ChaPanda服务器
+- DOMAIN,caedeg.chapanda.site
+- DOMAIN,usedeg.chapanda.site
+- DOMAIN,deedeg.chapanda.site
