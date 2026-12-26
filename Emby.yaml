@@ -5,4 +5,4 @@ payload:
 - DOMAIN,hkt01.easyemby.com
 - DOMAIN,hgc01.easyemby.com
 - DOMAIN,jp01.easyemby.com
-- DOMAIN,video.easyemby.com
+- DOMAIN-SUFFIX,video.easyemby.com
